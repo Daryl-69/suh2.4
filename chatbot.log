@@ -1,0 +1,314 @@
+2025-09-30 11:56:04,343 - __main__ - INFO - 🚀 Initializing Sehat Sahara Health Assistant...
+2025-09-30 11:56:04,344 - __main__ - INFO - 🦙 Checking Sehat Sahara API availability...
+2025-09-30 11:56:04,344 - __main__ - INFO - ⚠️ Sehat Sahara API not available - using rule-based responses with fallback
+2025-09-30 11:56:04,344 - __main__ - INFO - 🧠 Initializing Progressive NLU Processor...
+2025-09-30 11:56:04,344 - __main__ - INFO - ✅ NLU Processor initialized successfully
+2025-09-30 11:56:04,344 - __main__ - INFO - 💬 Initializing Progressive Response Generator...
+2025-09-30 11:56:04,345 - __main__ - INFO - ✅ Response Generator initialized successfully
+2025-09-30 11:56:04,345 - __main__ - INFO - Initializing Progressive Conversation Memory...
+2025-09-30 11:56:04,351 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 11:56:04,351 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 11:56:04,351 - __main__ - INFO - Conversation Memory initialized successfully
+2025-09-30 11:56:04,351 - __main__ - INFO - ✅ All AI components initialized for Sehat Sahara.
+2025-09-30 11:56:04,597 - __main__ - INFO - Database initialized successfully
+2025-09-30 11:56:04,607 - __main__ - INFO - ✅ Periodic task scheduler started
+2025-09-30 11:56:04,641 - __main__ - INFO - ✅ Admin System Metrics updated for 2025-09-30
+2025-09-30 11:56:04,697 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.246:5000
+2025-09-30 11:56:04,698 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-30 12:30:08,246 - __main__ - INFO - 🚀 Initializing Sehat Sahara Health Assistant...
+2025-09-30 12:30:08,246 - __main__ - INFO - 🦙 Checking Sehat Sahara API availability...
+2025-09-30 12:30:08,246 - __main__ - INFO - ⚠️ Sehat Sahara API not available - using rule-based responses with fallback
+2025-09-30 12:30:08,246 - __main__ - INFO - 🧠 Initializing Progressive NLU Processor...
+2025-09-30 12:30:08,246 - __main__ - INFO - ✅ NLU Processor initialized successfully
+2025-09-30 12:30:08,246 - __main__ - INFO - 💬 Initializing Progressive Response Generator...
+2025-09-30 12:30:08,247 - __main__ - INFO - ✅ Response Generator initialized successfully
+2025-09-30 12:30:08,247 - __main__ - INFO - Initializing Progressive Conversation Memory...
+2025-09-30 12:30:08,249 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 12:30:08,249 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 12:30:08,249 - __main__ - INFO - Conversation Memory initialized successfully
+2025-09-30 12:30:08,249 - __main__ - INFO - ✅ All AI components initialized for Sehat Sahara.
+2025-09-30 12:30:08,277 - __main__ - INFO - Database initialized successfully
+2025-09-30 12:30:08,294 - __main__ - INFO - ✅ Periodic task scheduler started
+2025-09-30 12:30:08,297 - __main__ - INFO - Metrics for 2025-09-30 already exist. Skipping.
+2025-09-30 12:30:08,313 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.246:5000
+2025-09-30 12:30:08,313 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-30 12:31:48,939 - __main__ - INFO - 🚀 Initializing Sehat Sahara Health Assistant...
+2025-09-30 12:31:48,939 - __main__ - INFO - 🦙 Checking Sehat Sahara API availability...
+2025-09-30 12:31:48,939 - __main__ - INFO - ⚠️ Sehat Sahara API not available - using rule-based responses with fallback
+2025-09-30 12:31:48,939 - __main__ - INFO - 🧠 Initializing Progressive NLU Processor...
+2025-09-30 12:31:48,939 - __main__ - INFO - ✅ NLU Processor initialized successfully
+2025-09-30 12:31:48,939 - __main__ - INFO - 💬 Initializing Progressive Response Generator...
+2025-09-30 12:31:48,940 - __main__ - INFO - ✅ Response Generator initialized successfully
+2025-09-30 12:31:48,940 - __main__ - INFO - Initializing Progressive Conversation Memory...
+2025-09-30 12:31:48,941 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 12:31:48,942 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 12:31:48,942 - __main__ - INFO - Conversation Memory initialized successfully
+2025-09-30 12:31:48,942 - __main__ - INFO - ✅ All AI components initialized for Sehat Sahara.
+2025-09-30 12:31:48,967 - __main__ - INFO - Database initialized successfully
+2025-09-30 12:31:48,980 - __main__ - INFO - ✅ Periodic task scheduler started
+2025-09-30 12:31:48,982 - __main__ - INFO - Metrics for 2025-09-30 already exist. Skipping.
+2025-09-30 12:31:48,995 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.246:5000
+2025-09-30 12:31:48,995 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-30 13:18:57,317 - __main__ - INFO - 🚀 Initializing Sehat Sahara Health Assistant...
+2025-09-30 13:18:57,319 - __main__ - INFO - 🦙 Checking Sehat Sahara API availability...
+2025-09-30 13:18:57,319 - __main__ - INFO - ⚠️ Sehat Sahara API not available - using rule-based responses with fallback
+2025-09-30 13:18:57,319 - __main__ - INFO - 🧠 Initializing Progressive NLU Processor...
+2025-09-30 13:18:57,319 - __main__ - INFO - ✅ NLU Processor initialized successfully
+2025-09-30 13:18:57,320 - __main__ - INFO - 💬 Initializing Progressive Response Generator...
+2025-09-30 13:18:57,320 - __main__ - INFO - ✅ Response Generator initialized successfully
+2025-09-30 13:18:57,320 - __main__ - INFO - Initializing Progressive Conversation Memory...
+2025-09-30 13:18:57,323 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 13:18:57,323 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 13:18:57,323 - __main__ - INFO - Conversation Memory initialized successfully
+2025-09-30 13:18:57,324 - __main__ - INFO - ✅ All AI components initialized for Sehat Sahara.
+2025-09-30 13:18:57,353 - __main__ - INFO - Database initialized successfully
+2025-09-30 13:18:57,371 - __main__ - INFO - ✅ Periodic task scheduler started
+2025-09-30 13:18:57,374 - __main__ - INFO - Metrics for 2025-09-30 already exist. Skipping.
+2025-09-30 13:18:57,395 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.246:5000
+2025-09-30 13:18:57,396 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-30 13:42:39,919 - __main__ - INFO - 🚀 Initializing Sehat Sahara Health Assistant...
+2025-09-30 13:42:39,920 - __main__ - INFO - 🦙 Checking Sehat Sahara API availability...
+2025-09-30 13:42:39,920 - __main__ - INFO - ⚠️ Sehat Sahara API not available - using rule-based responses with fallback
+2025-09-30 13:42:39,920 - __main__ - INFO - 🧠 Initializing Progressive NLU Processor...
+2025-09-30 13:42:39,920 - __main__ - INFO - ✅ NLU Processor initialized successfully
+2025-09-30 13:42:39,920 - __main__ - INFO - 💬 Initializing Progressive Response Generator...
+2025-09-30 13:42:39,920 - __main__ - INFO - ✅ Response Generator initialized successfully
+2025-09-30 13:42:39,920 - __main__ - INFO - Initializing Progressive Conversation Memory...
+2025-09-30 13:42:39,922 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 13:42:39,922 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 13:42:39,922 - __main__ - INFO - Conversation Memory initialized successfully
+2025-09-30 13:42:39,923 - __main__ - INFO - ✅ All AI components initialized for Sehat Sahara.
+2025-09-30 13:42:39,953 - __main__ - INFO - Database initialized successfully
+2025-09-30 13:42:39,973 - __main__ - INFO - ✅ Periodic task scheduler started
+2025-09-30 13:42:39,977 - __main__ - INFO - Metrics for 2025-09-30 already exist. Skipping.
+2025-09-30 13:42:39,993 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.246:5000
+2025-09-30 13:42:39,993 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-30 13:44:48,433 - __main__ - INFO - 🚀 Initializing Sehat Sahara Health Assistant...
+2025-09-30 13:44:48,433 - __main__ - INFO - 🦙 Checking Sehat Sahara API availability...
+2025-09-30 13:44:48,433 - __main__ - INFO - ⚠️ Sehat Sahara API not available - using rule-based responses with fallback
+2025-09-30 13:44:48,433 - __main__ - INFO - 🧠 Initializing Progressive NLU Processor...
+2025-09-30 13:44:48,434 - __main__ - INFO - ✅ NLU Processor initialized successfully
+2025-09-30 13:44:48,434 - __main__ - INFO - 💬 Initializing Progressive Response Generator...
+2025-09-30 13:44:48,434 - __main__ - INFO - ✅ Response Generator initialized successfully
+2025-09-30 13:44:48,434 - __main__ - INFO - Initializing Progressive Conversation Memory...
+2025-09-30 13:44:48,436 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 13:44:48,436 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 13:44:48,436 - __main__ - INFO - Conversation Memory initialized successfully
+2025-09-30 13:44:48,437 - __main__ - INFO - ✅ All AI components initialized for Sehat Sahara.
+2025-09-30 13:44:48,471 - __main__ - INFO - Database initialized successfully
+2025-09-30 13:44:48,481 - __main__ - INFO - ✅ Periodic task scheduler started
+2025-09-30 13:44:48,483 - __main__ - INFO - Metrics for 2025-09-30 already exist. Skipping.
+2025-09-30 13:44:48,504 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.246:5000
+2025-09-30 13:44:48,505 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-30 14:04:28,760 - werkzeug - ERROR - 127.0.0.1 - - [30/Sep/2025 14:04:28] code 400, message Bad request version ('\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01DÍ\x00\x05\x00\x03\x02h2\x00#\x00\x00\x00+\x00\x07\x06')
+2025-09-30 14:04:28,761 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:04:28] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03W!DìÑ^$<Ja\x96ÁSÕ\x8bÚ\x10óÝv¹L\x8a\x81´6ù!¹óä\x03 ÕäSÛ÷z\x94\x10ü\x98ù\x9dõ\x9aE\x0dQðw\x1d-\x9e."xèI½Ç8t\x87\x00 JJ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x85ZZ\x00\x00\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00\x12\x00\x00ÿ\x01\x00\x01\x00\x00-\x00\x02\x01\x01\x00\x0d\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01DÍ\x00\x05\x00\x03\x02h2\x00#\x00\x00\x00+\x00\x07\x06[0m" 400 -
+2025-09-30 14:04:29,012 - werkzeug - ERROR - 127.0.0.1 - - [30/Sep/2025 14:04:29] code 400, message Bad request version ('+8¾ì')
+2025-09-30 14:04:29,012 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:04:29] "[31m[1m\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03£ öâ\x94Fñ\x06\x1c\x95\x0c§èvÐG\x89uRÙâYD0É\x9að\x04c\x1c\x96Û øä×\x17\x93°þöa\x0dTÐÖ§·qY½R3\\­\x90I7údïQ\x09èR\x00 êê\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06¥\x9a\x9a\x00\x00þ\x0d\x01\x1a\x00\x00\x01\x00\x01ÿ\x00 å\x05Ó^­Þ1\x07·é/u&x\x8a§hV!N¬SYLyÃ\x19\x12í\x7fá-\x00ð\x1dy³\x84ÄÇAÇJ\x8e\x93\x87CR%.\x1fÞû¸«M|TÖÝ4A^\x09?(ÔöU$j#kú\x15Úµ\x93\x90\x1bï'ÄÉËÄ£sÃ\x18á\x85èY\x08É®\x07í¤Øx¡\x9cU\x0cös\x17WkÛË-\x180ßaãÿÙ¹÷Ô/ÁçB\x96Za\x98\x05D\x89f\x9d\x1b%Ñ²Df\x9b>æ\x85Ã¸µF8\x87\x84Ù\x03\x8b\x86\x8a(AªææÖÏ\x82.k\x1eRG¹;ø\x9b9?\x8dæÂa0ìOÖ\x9cMädnÄx\x0frIBp\x14ÑtýIù¿iî\x1f\x94\x89\x09ò·è\x8eS"\x8eõ\x17ç!\x14\x13zAÕá"¾(\x83´¯^iç?%|;\\\x09þ&]q/Ù\x8e®\x16ts £Ák\x9c\x9b1í\x0fÄN\x09`\x84v\x85ú\x89\x8c(\x00-\x00\x02\x01\x01\x003\x04ï\x04í\x1a\x1a\x00\x01\x00\x11ì\x04À&\x8c¥eÀ¶<jH´\x19\x94@C"¹|®\x13\x81t\x15ÈÃ\x87Å Î¶\x1d\x1a&VA&w/\x9aÄ\x01¢\\\x9f0Y'§9(I4Y\x992\x17E\x07;£\x88¬ÜG\x1fR,l´\x19Ýù¥\x9bc\x92®Y|ß\x91\x92ôÈ©¹øVôÊa®\x91^ö\x19@%\x02\x08\x1eå #ñ¡ie\x15ãµW]:/¦òDm\x90\x0bóçTcä\x16Ã¥^l\x99xË£¡\x086ÈÚ¹\x8d\x88$¯ñ Jô\x97nç5§\x96Õ/\x1f+8¾ì[0m" 400 -
+2025-09-30 14:04:29,064 - werkzeug - ERROR - 127.0.0.1 - - [30/Sep/2025 14:04:29] code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03GQÔJ\x86\x1b*°°')
+2025-09-30 14:04:29,064 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:04:29] "[31m[1m\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03GQÔJ\x86\x1b*°°\x85\x93[0m" 400 -
+2025-09-30 14:04:29,316 - werkzeug - ERROR - 127.0.0.1 - - [30/Sep/2025 14:04:29] code 400, message Bad request version ('ÊÊ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06Ejj\x00\x00\x00')
+2025-09-30 14:04:29,317 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:04:29] "[31m[1m\x16\x03\x01\x06²\x01\x00\x06®\x03\x03\x8d\x1b\x8b\x81\x9d\x87ÿ\x0e¤Ýç\x89C_ò'Cy\x00õñ\x87Í\x9aÃÞÞ!+¨\x9e\x04 \x09A\x08\x09â\x00\x10åàâp\x01çØ©\x03\x1aâÔðd\x0d\x94"¢òÊeJ\x1c¬§\x00 ÊÊ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06Ejj\x00\x00\x00[0m" 400 -
+2025-09-30 14:04:46,126 - __main__ - INFO - 🚀 Initializing Sehat Sahara Health Assistant...
+2025-09-30 14:04:46,126 - __main__ - INFO - 🦙 Checking Sehat Sahara API availability...
+2025-09-30 14:04:46,126 - __main__ - INFO - ⚠️ Sehat Sahara API not available - using rule-based responses with fallback
+2025-09-30 14:04:46,126 - __main__ - INFO - 🧠 Initializing Progressive NLU Processor...
+2025-09-30 14:04:46,127 - __main__ - INFO - ✅ NLU Processor initialized successfully
+2025-09-30 14:04:46,127 - __main__ - INFO - 💬 Initializing Progressive Response Generator...
+2025-09-30 14:04:46,127 - __main__ - INFO - ✅ Response Generator initialized successfully
+2025-09-30 14:04:46,127 - __main__ - INFO - Initializing Progressive Conversation Memory...
+2025-09-30 14:04:46,129 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 14:04:46,130 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 14:04:46,130 - __main__ - INFO - Conversation Memory initialized successfully
+2025-09-30 14:04:46,130 - __main__ - INFO - ✅ All AI components initialized for Sehat Sahara.
+2025-09-30 14:04:46,165 - __main__ - INFO - Database initialized successfully
+2025-09-30 14:04:46,178 - __main__ - INFO - ✅ Periodic task scheduler started
+2025-09-30 14:04:46,181 - __main__ - INFO - Metrics for 2025-09-30 already exist. Skipping.
+2025-09-30 14:04:46,198 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.246:5000
+2025-09-30 14:04:46,198 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-30 14:05:00,320 - werkzeug - ERROR - 127.0.0.1 - - [30/Sep/2025 14:05:00] code 400, message Bad request version ('êê\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06e\x9a\x9a\x00\x00\x003\x04ï\x04íêê\x00\x01\x00\x11ì\x04À')
+2025-09-30 14:05:00,320 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:05:00] "[31m[1m\x16\x03\x01\x06Ò\x01\x00\x06Î\x03\x03¨)óàÇ<hÏ^Ì³\x04þ\x12\x13\x06\x04/6\x9dW\x85³¥Y\x02\x87L\x82ÿ{F ¹£\x19Qh\x18È\x83¤9\x97¼d@§NÃÒì\x1bN\x7fEwÑÝiý'\x16î\x0d\x00 êê\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06e\x9a\x9a\x00\x00\x003\x04ï\x04íêê\x00\x01\x00\x11ì\x04À[0m" 400 -
+2025-09-30 14:05:00,571 - werkzeug - ERROR - 127.0.0.1 - - [30/Sep/2025 14:05:00] code 400, message Bad request version ('2ª\x8e@9£¦+d?á\x00Ìl½\x95\x17®\x98TsÃóSIIÀ\x11ÂC~9¼é\x82ÈâÓtíd§\x00gE¶@\x0f¶\x02\x84»,À~\x86L')
+2025-09-30 14:05:00,572 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:05:00] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03=hì\x81UO@\x92ð\x07f\x83n:;·¥Väê\x06ýhZNM\x03\x0f\x1aí\x8fm =äÓåà\x10\x172î\x1f²:_\x8a¸Ä\x0dÛ\x9d¤µæ2á\x07Îd^V[Ïh\x00 zz\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x85ZZ\x00\x00DÍ\x00\x05\x00\x03\x02h2\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00+\x00\x07\x06JJ\x03\x04\x03\x03\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00\x0d\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x003\x04ï\x04íJJ\x00\x01\x00\x11ì\x04ÀEÛ"w|\x88~ë\x8d[Â4\x14çs\x9e\x17(h\x96\x00\x80|9¨¦\x12^õI»ZÏ\x98ºÆV\x93S\x0b`\x04\x91`DBæz#À\x0daeÈk\x885ÏLÍÉù\x1f\x10yu\x02ìBç\x9b\x9bY\x83Ì»05ó[K\x89©0S\x00Ï*Q9 B]6Ì\x07w\x86o\x17Åi'§zä\x0b¢\x91\x01®N\x01\x81Y¶:w\x94R\x86ô\x95°rÅ\x02\x95t,\x05A\x06¶\x8e§Azx;\x81ëó\x98¨*ÊEÌ\x95ªSl\x98G\x89b*ZÏY\x14eÆ\x0b÷0\x0b"G25Ék\x0f\x8c¼Íµ\x17\x97£/_+\x03ì\x91\x0fÍ«R¸d°\x82ÀÇÏvZ#A\x05ß{\x05\x1cX\x8aJ\x80\x82Ü ¢\x9d\x14¯\x86PÆ,Ê \x98ç\\\x8eBB8\x19k\x91ÊÆ9f\x10~\x10:*5Hy`\x0d2ª\x8e@9£¦+d?á\x00Ìl½\x95\x17®\x98TsÃóSIIÀ\x11ÂC~9¼é\x82ÈâÓtíd§\x00gE¶@\x0f¶\x02\x84»,À~\x86L[0m" 400 -
+2025-09-30 14:05:00,624 - werkzeug - ERROR - 127.0.0.1 - - [30/Sep/2025 14:05:00] code 400, message Bad request version ('àxQWa\x92yH°LË\x98æ£GåãW\x95¹$Ý')
+2025-09-30 14:05:00,625 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:05:00] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03Ê\x13é\x86äÙC\x90¿¬sû7$²Ô4\x0eg¼ã¡1\x87H½P\x95\x01:±x 3¹7iCÛï\x10G÷,H\x98\x80j^ \x80,F\x17/S\x06b\x8b\x15pÓóN\x99\x00 úú\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x85zz\x00\x00\x003\x04ï\x04íêê\x00\x01\x00\x11ì\x04ÀWÆ¿\x19´S25£é\x08\x84ÇÈ5\x12G\x92\x99¤tF\x12\x86ß«P\x1dã\x8bg¨Çfû&Ó\x03H\x90\x87¿·T`ó;\x8e\x13ÑM;À\\0\\Za\x80Ç/\x82)-\x17!\x8d²¬½Ë;J+\x01H\x89L\x1e\x80Ãõ\x17±\x07)rkg7\x1f|DCab\x08c\\\x8d¥}+eR[\x13\x95¤²;ÂØ\x18½Ñ\x18\x9f\x81m¡û½\x8dgÏªY\x8aP\x92Î:\x9cJ\x05eP'KK&â\x86¥\x85\x89\x9cXMi×\x94ýY\x02wã\x01×£¿ñi\x98\x94À±\x86+\x1a¾u\\\x06¥¥>ñlâ\x09g%f}\x02Æ7Í\x8c*ï4\x11ßóg\x96¼\x82¢Ø\x04Õ±\x0bàxQWa\x92yH°LË\x98æ£GåãW\x95¹$Ý[0m" 400 -
+2025-09-30 14:05:00,875 - werkzeug - ERROR - 127.0.0.1 - - [30/Sep/2025 14:05:00] code 400, message Bad request version ('localhost\x00')
+2025-09-30 14:05:00,875 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:05:00] "[31m[1m\x16\x03\x01\x06Ò\x01\x00\x06Î\x03\x03\x1c>î>\x96ðËµ\x8bG?\x7fDÚ%Í9\x8eØ\x0c\x07j¯¹ÇR¡UÁté\x0f Da²¢ä·\x86\x04\x00Z °\x98ë=Y\x02\x92\x01`\x15v:\x9d\x81ÎÙ\x0d\x01¥²ð\x00 ZZ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06eªª\x00\x00\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00\x0b\x00\x02\x01\x00\x00\x0d\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00\x1b\x00\x03\x02\x00\x02\x00+\x00\x07\x06ZZ\x03\x04\x03\x03\x00\x00\x00\x0e\x00\x0c\x00\x00\x09localhost\x00[0m" 400 -
+2025-09-30 14:05:58,412 - werkzeug - ERROR - 127.0.0.1 - - [30/Sep/2025 14:05:58] code 400, message Bad request version ('Wj#^\x01N±¡vÓë\x00UÃ£\x05\x8c9Yu\x18Êá\x97S¶v2ÌGr\x8aEº³\x9fc\x98_i¬QÌ')
+2025-09-30 14:05:58,412 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:05:58] "[31m[1m\x16\x03\x01\x06Ò\x01\x00\x06Î\x03\x030~\x1eÙc(p]XË\x00¦ÿ±Ú¢\x13¬)\x08 \x84áÁº\x0c¿\x9c\x00\x8fÉ\x13  f¶NôÄØg¸\x8e\x02ç9ÿ\x17z\x9c\x955\x94\x8d5IèÈx\x962ê\x95Å\x07\x00 ÊÊ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06eêê\x00\x00\x00\x17\x00\x00\x00#\x00\x00\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00\x12\x00\x00þ\x0d\x00Ú\x00\x00\x01\x00\x01Î\x00 \x9d@ù7\x8aÔdI\x9e^ÿ5Ø~\x9bDØö\x9dï,3n\x90¡t\x9b±\x9fôó1\x00°¨\x8abw"\x94éâW4k\x08ÎÑUÍeªÀ\x89\x00\x86"ÅÄ©ÂÐ\x11Ø$\x8d\x8eÆz\x13ÜRÊ"\x82ûøÊyÎB\x9d\x943/|\x98f\x0eCÓ.·U\x05rèx\x07Î\x07\x87bSæ\x8f\x08ÿó\x8aåeºÚîK¿ÂÓ°B@¼\x17ÙÚ»©ØVh­!{\x80\x0551\x06\x12ãî§\x0e\x97¡áZîàÿ$!\x13Ëá\x81*Bò\x13âD' \x9a\x0eæ\x95y\x10\x08°Q YÏÂ©Ão\x1cÏ\x8a\x14\x02nP<ý\x1dbø\x07ë,$»t\x03]\x1eÎm\x0d\x87ûVB\x1d\x00\x1b\x00\x03\x02\x00\x02\x003\x04ï\x04í::\x00\x01\x00\x11ì\x04À\x81+f\x97\x05AÏ°EÐ@\x81«jÍ©|nf²Î\x93\x84\x89í`¡«±;ývj¿;gy\x96\x866µ^\x94B#3Ì\x03!ëU\x1b+M#ù\x8b\x05Å£0\x82\x9f¸,¼\x18i>\x81\x06\x1cWj#^\x01N±¡vÓë\x00UÃ£\x05\x8c9Yu\x18Êá\x97S¶v2ÌGr\x8aEº³\x9fc\x98_i¬QÌ[0m" 400 -
+2025-09-30 14:05:58,663 - werkzeug - ERROR - 127.0.0.1 - - [30/Sep/2025 14:05:58] code 400, message Bad request version ('<B')
+2025-09-30 14:05:58,663 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:05:58] "[31m[1m\x16\x03\x01\x06Ò\x01\x00\x06Î\x03\x03µ× ²ü\x16eÙA§ÓqW\x89ñ¤\x80åå²¶â±UÆR)ÉÜ\x05Tê \x06¥\x9aùD<'fKÔëR\x04\x16×\x91/\x1e\x10$a+ç\x1aq\x89\x06\x8cþÝ\x98â\x00 \x9a\x9a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06e\x9a\x9a\x00\x00\x00\x17\x00\x00\x00-\x00\x02\x01\x01\x00\x05\x00\x05\x01\x00\x00\x00\x00ÿ\x01\x00\x01\x00\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00\x1b\x00\x03\x02\x00\x02\x00+\x00\x07\x06ªª\x03\x04\x03\x03\x00\x0d\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00#\x00\x00\x00\x0b\x00\x02\x01\x00\x003\x04ï\x04í**\x00\x01\x00\x11ì\x04À»ç\x85ù@\x849\x12\x06\x05H\x86\x12t£e\x1c \x02\x13\x0eàLÆ"À20ôÄâ[º[Ë<N[DvèX <B[0m" 400 -
+2025-09-30 14:05:58,715 - werkzeug - ERROR - 127.0.0.1 - - [30/Sep/2025 14:05:58] code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x06²\x01\x00\x06®\x03\x03Í°ÃÓ\\y\x16')
+2025-09-30 14:05:58,715 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:05:58] "[31m[1m\x16\x03\x01\x06²\x01\x00\x06®\x03\x03Í°ÃÓ\\y\x16\x85B\x94"÷w|áú\x9c\x92Qå±Á9è-`Xd[0m" 400 -
+2025-09-30 14:05:58,966 - werkzeug - ERROR - 127.0.0.1 - - [30/Sep/2025 14:05:58] code 400, message Bad request version ('\x00\x02\x01\x00\x00')
+2025-09-30 14:05:58,966 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:05:58] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03Ø\x1aà\x878 \x914ÑM\x0bó"1~Wi \x8cZ®Î|K`\x05Ëpk\x06®Ç B#à(Õ\x98÷¬8iW\x09×d-Ii7\\L\x08|j{[©@\x84¹_\x19\x06\x00 ºº\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x85úú\x00\x00\x00#\x00\x00ÿ\x01\x00\x01\x00\x00\x0b\x00\x02\x01\x00\x00[0m" 400 -
+2025-09-30 14:07:33,262 - __main__ - INFO - 🚀 Initializing Sehat Sahara Health Assistant...
+2025-09-30 14:07:33,262 - __main__ - INFO - 🦙 Checking Sehat Sahara API availability...
+2025-09-30 14:07:33,262 - __main__ - INFO - ⚠️ Sehat Sahara API not available - using rule-based responses with fallback
+2025-09-30 14:07:33,262 - __main__ - INFO - 🧠 Initializing Progressive NLU Processor...
+2025-09-30 14:07:33,262 - __main__ - INFO - ✅ NLU Processor initialized successfully
+2025-09-30 14:07:33,263 - __main__ - INFO - 💬 Initializing Progressive Response Generator...
+2025-09-30 14:07:33,263 - __main__ - INFO - ✅ Response Generator initialized successfully
+2025-09-30 14:07:33,263 - __main__ - INFO - Initializing Progressive Conversation Memory...
+2025-09-30 14:07:33,265 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 14:07:33,266 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 14:07:33,266 - __main__ - INFO - Conversation Memory initialized successfully
+2025-09-30 14:07:33,266 - __main__ - INFO - ✅ All AI components initialized for Sehat Sahara.
+2025-09-30 14:07:33,300 - __main__ - INFO - Database initialized successfully
+2025-09-30 14:07:33,311 - __main__ - INFO - ✅ Periodic task scheduler started
+2025-09-30 14:07:33,314 - __main__ - INFO - Metrics for 2025-09-30 already exist. Skipping.
+2025-09-30 14:07:33,332 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.246:5000
+2025-09-30 14:07:33,332 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-30 14:08:01,463 - werkzeug - ERROR - 127.0.0.1 - - [30/Sep/2025 14:08:01] code 400, message Bad request version ('ù\x86ÛûYq°Ý¢\x00')
+2025-09-30 14:08:01,463 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:08:01] "[31m[1m\x16\x03\x01\x06Ò\x01\x00\x06Î\x03\x03\x16×\x8bÕ\x96\x9a\x9cÉþÁe=·'\x03³\x90Z4h¼.æ\x97\x0b\x93²0h\x82\x9f\x85 ü²E¶\x18GßIö\x14u\x8f&T\x87ç\x06¥½xú\x84Á \x90;E!»¿s\x1d\x00 ÚÚ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06eÊÊ\x00\x00\x00\x0d\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00-\x00\x02\x01\x01þ\x0d\x00Ú\x00\x00\x01\x00\x01\\\x00 î?\x16ûê§\x0f\x16s$æÌÐCÇM\x08_:ô5ô¦Ã\x81.øí\x1cB\x08\x03\x00°O8g¶Æ«\x99\x19:\x1eº\x16ªXXÊPÖ¹Ãl\x1dR\x91Ú´çñ\x0e\x87d:cëYÿå\x9d_ã£ÄvàX\x10"7\x86]¥\x85Q%O[\x99j8l\x00ö\x16²!\x9e¥NÝÜïÇ\x89g"\x1f\x09wÌä\x09kí\x8a\x91\x01Óq@±OEß\x95\x0c\x11\x03VÙx;²r3#\x9fâ4ü\x8bNHX®}yYL\x9dc4]\x19x½\x10Â\x0dã\x92®Ä­äº\x024\x14\x01\x1a¥³Ü\x0cz\x90eÌ¤kÑ\x9fxÊÇA}Á<h\x15\x17\x9f\x07#;\x0cù\x86ÛûYq°Ý¢\x00[0m" 400 -
+2025-09-30 14:08:01,715 - werkzeug - ERROR - 127.0.0.1 - - [30/Sep/2025 14:08:01] code 400, message Bad request version ('«Ib\x00')
+2025-09-30 14:08:01,715 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:08:01] "[31m[1m\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03Ûkô\x80¾\x18Æ\x877î_\x0e­\x91Üã\x8e7Íñxª×ÿFÅ_øà\x89¤4 ³X4÷«8¸ ]Q\x8fÁv\x80hV{*°\x16'cÿú¥¥!D\x85«Ib\x00 [0m" 400 -
+2025-09-30 14:08:01,766 - werkzeug - ERROR - 127.0.0.1 - - [30/Sep/2025 14:08:01] code 400, message Bad request version ('\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00')
+2025-09-30 14:08:01,766 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:08:01] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03\x19\x02«U\x15Û1<Óºvði\x16G\x14\x96­´¼".Wï¤\x1bw¹\x7fúRJ ËñÄ\x1b£\x9c\x83í\x81K'¢x0Î8ðò\x16¶Ow\x9d\x16D\x85\x1dÞÂ=L-\x00 \x1a\x1a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x85**\x00\x00\x00#\x00\x00\x00\x0b\x00\x02\x01\x00\x00-\x00\x02\x01\x01\x00\x1b\x00\x03\x02\x00\x02DÍ\x00\x05\x00\x03\x02h2\x00\x12\x00\x00\x00\x17\x00\x00\x00\x0d\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00[0m" 400 -
+2025-09-30 14:08:02,018 - werkzeug - ERROR - 127.0.0.1 - - [30/Sep/2025 14:08:02] code 400, message Bad request version ('Â1E¨çÆ¥,')
+2025-09-30 14:08:02,018 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:08:02] "[31m[1m\x16\x03\x01\x06Ò\x01\x00\x06Î\x03\x03\x15iÛË*\x93ÃÊy\x0f<ÇÚp\x86#GO6ô\x96O§)Ü\x95Q-\x8aÔj\x1d \x8aeü*M\x9f\x019Õ\x7fÖe\x15\x96§\x82\x0cPúÎü\x85þ\x8eÊÆÈ\x84\x1dõ;ü\x00 zz\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06eÊÊ\x00\x00\x00\x1b\x00\x03\x02\x00\x02ÿ\x01\x00\x01\x00þ\x0d\x00Ú\x00\x00\x01\x00\x01Õ\x00 \x99üä©\x0bä{ýÆ¸ë#OsÆ\x15\x01\x1d%tÝc\x84áAHû\x95\x9b/»\x15\x00°ÍÅ\x0d(U\x16ÅB+\x80jp0°î¿-ÿ¬+å\x15É\x0fm3\x06bïnüÛá\x08º©ÎÇ\x01\x94\x04Ë\x96\x8f®ù®\x1f"\x10Á¯)£\x19A:ã-\x9cDÈy<\x8eb:\x16\x82\x10\x91»\x91\x1c\x9b\x14í\x99\x95öê\x1dìì¢ãrÒÇë³\x17Ê§Õ\x84qô\x8bÙõ\x1fóD\x00êeT/ô³ýDn%¤»fÂOî÷l\x9f"C\x96ªfèàÐcSn\x89\x09$\x1dM!T³¥52±\x7fÙ+¾Í\x89FExnÂ*÷\x89\x92\x08ÅlÑ<$\x08T¨0ñ\x81\x83c\x00\x17\x00\x00\x00-\x00\x02\x01\x01\x00\x05\x00\x05\x01\x00\x00\x00\x00DÍ\x00\x05\x00\x03\x02h2\x00\x0b\x00\x02\x01\x00\x00#\x00\x00\x003\x04ï\x04íÚÚ\x00\x01\x00\x11ì\x04À1vÎéuÌMÕ¬9w\x98E\x87\x94Úö½ýâqÞ\x90U A{w¸_ÙQË\x89Æ\x1a\x813\x18·\x1c%\x0f\x8a EôiÉ\x89-nö|tÜ_"GÄÙ\x977\x0bj\x9b\x01#Cõ"\x14\x99÷\x04¡\x03\x10£Q\x1a\x16 Â1E¨çÆ¥,[0m" 400 -
+2025-09-30 14:09:00,088 - __main__ - INFO - 🚀 Initializing Sehat Sahara Health Assistant...
+2025-09-30 14:09:00,089 - __main__ - INFO - 🦙 Checking Sehat Sahara API availability...
+2025-09-30 14:09:00,089 - __main__ - INFO - ⚠️ Sehat Sahara API not available - using rule-based responses with fallback
+2025-09-30 14:09:00,089 - __main__ - INFO - 🧠 Initializing Progressive NLU Processor...
+2025-09-30 14:09:00,090 - __main__ - INFO - ✅ NLU Processor initialized successfully
+2025-09-30 14:09:00,090 - __main__ - INFO - 💬 Initializing Progressive Response Generator...
+2025-09-30 14:09:00,090 - __main__ - INFO - ✅ Response Generator initialized successfully
+2025-09-30 14:09:00,090 - __main__ - INFO - Initializing Progressive Conversation Memory...
+2025-09-30 14:09:00,095 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 14:09:00,095 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 14:09:00,096 - __main__ - INFO - Conversation Memory initialized successfully
+2025-09-30 14:09:00,096 - __main__ - INFO - ✅ All AI components initialized for Sehat Sahara.
+2025-09-30 14:09:00,134 - __main__ - INFO - Database initialized successfully
+2025-09-30 14:09:00,146 - __main__ - INFO - ✅ Periodic task scheduler started
+2025-09-30 14:09:00,149 - __main__ - INFO - Metrics for 2025-09-30 already exist. Skipping.
+2025-09-30 14:09:00,175 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.246:5000
+2025-09-30 14:09:00,175 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-30 14:34:38,875 - __main__ - INFO - 🚀 Initializing Sehat Sahara Health Assistant...
+2025-09-30 14:34:38,875 - __main__ - INFO - 🦙 Checking Sehat Sahara API availability...
+2025-09-30 14:34:38,875 - __main__ - INFO - ⚠️ Sehat Sahara API not available - using rule-based responses with fallback
+2025-09-30 14:34:38,875 - __main__ - INFO - 🧠 Initializing Progressive NLU Processor...
+2025-09-30 14:34:38,875 - __main__ - INFO - ✅ NLU Processor initialized successfully
+2025-09-30 14:34:38,876 - __main__ - INFO - 💬 Initializing Progressive Response Generator...
+2025-09-30 14:34:38,876 - __main__ - INFO - ✅ Response Generator initialized successfully
+2025-09-30 14:34:38,876 - __main__ - INFO - Initializing Progressive Conversation Memory...
+2025-09-30 14:34:38,878 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 14:34:38,878 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 14:34:38,878 - __main__ - INFO - Conversation Memory initialized successfully
+2025-09-30 14:34:38,878 - __main__ - INFO - ✅ All AI components initialized for Sehat Sahara.
+2025-09-30 14:34:38,909 - __main__ - INFO - Database initialized successfully
+2025-09-30 14:34:38,920 - __main__ - INFO - ✅ Periodic task scheduler started
+2025-09-30 14:34:38,923 - __main__ - INFO - Metrics for 2025-09-30 already exist. Skipping.
+2025-09-30 14:34:38,940 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.246:5000
+2025-09-30 14:34:38,940 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-30 14:38:33,127 - __main__ - INFO - 🚀 Initializing Sehat Sahara Health Assistant...
+2025-09-30 14:38:33,127 - __main__ - INFO - 🦙 Checking Sehat Sahara API availability...
+2025-09-30 14:38:33,128 - __main__ - INFO - ⚠️ Sehat Sahara API not available - using rule-based responses with fallback
+2025-09-30 14:38:33,128 - __main__ - INFO - 🧠 Initializing Progressive NLU Processor...
+2025-09-30 14:38:33,128 - __main__ - INFO - ✅ NLU Processor initialized successfully
+2025-09-30 14:38:33,128 - __main__ - INFO - 💬 Initializing Progressive Response Generator...
+2025-09-30 14:38:33,128 - __main__ - INFO - ✅ Response Generator initialized successfully
+2025-09-30 14:38:33,128 - __main__ - INFO - Initializing Progressive Conversation Memory...
+2025-09-30 14:38:33,130 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 14:38:33,130 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 14:38:33,130 - __main__ - INFO - Conversation Memory initialized successfully
+2025-09-30 14:38:33,131 - __main__ - INFO - ✅ All AI components initialized for Sehat Sahara.
+2025-09-30 14:38:33,161 - __main__ - INFO - Database initialized successfully
+2025-09-30 14:38:33,173 - __main__ - INFO - ✅ Periodic task scheduler started
+2025-09-30 14:38:33,175 - __main__ - INFO - Metrics for 2025-09-30 already exist. Skipping.
+2025-09-30 14:38:33,189 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.246:5000
+2025-09-30 14:38:33,189 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-30 14:39:52,429 - __main__ - INFO - 🚀 Initializing Sehat Sahara Health Assistant...
+2025-09-30 14:39:52,429 - __main__ - INFO - 🦙 Checking Sehat Sahara API availability...
+2025-09-30 14:39:52,429 - __main__ - INFO - ⚠️ Sehat Sahara API not available - using rule-based responses with fallback
+2025-09-30 14:39:52,429 - __main__ - INFO - 🧠 Initializing Progressive NLU Processor...
+2025-09-30 14:39:52,429 - __main__ - INFO - ✅ NLU Processor initialized successfully
+2025-09-30 14:39:52,430 - __main__ - INFO - 💬 Initializing Progressive Response Generator...
+2025-09-30 14:39:52,430 - __main__ - INFO - ✅ Response Generator initialized successfully
+2025-09-30 14:39:52,430 - __main__ - INFO - Initializing Progressive Conversation Memory...
+2025-09-30 14:39:52,432 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 14:39:52,432 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 14:39:52,432 - __main__ - INFO - Conversation Memory initialized successfully
+2025-09-30 14:39:52,432 - __main__ - INFO - ✅ All AI components initialized for Sehat Sahara.
+2025-09-30 14:39:52,468 - __main__ - INFO - Database initialized successfully
+2025-09-30 14:39:52,478 - __main__ - INFO - ✅ Periodic task scheduler started
+2025-09-30 14:39:52,480 - __main__ - INFO - Metrics for 2025-09-30 already exist. Skipping.
+2025-09-30 14:39:52,499 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.246:5000
+2025-09-30 14:39:52,500 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-30 14:41:24,430 - __main__ - INFO - 🚀 Initializing Sehat Sahara Health Assistant...
+2025-09-30 14:41:24,430 - __main__ - INFO - 🦙 Checking Sehat Sahara API availability...
+2025-09-30 14:41:24,430 - __main__ - INFO - ⚠️ Sehat Sahara API not available - using rule-based responses with fallback
+2025-09-30 14:41:24,431 - __main__ - INFO - 🧠 Initializing Progressive NLU Processor...
+2025-09-30 14:41:24,431 - __main__ - INFO - ✅ NLU Processor initialized successfully
+2025-09-30 14:41:24,431 - __main__ - INFO - 💬 Initializing Progressive Response Generator...
+2025-09-30 14:41:24,431 - __main__ - INFO - ✅ Response Generator initialized successfully
+2025-09-30 14:41:24,431 - __main__ - INFO - Initializing Progressive Conversation Memory...
+2025-09-30 14:41:24,433 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 14:41:24,433 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 14:41:24,434 - __main__ - INFO - Conversation Memory initialized successfully
+2025-09-30 14:41:24,434 - __main__ - INFO - ✅ All AI components initialized for Sehat Sahara.
+2025-09-30 14:41:24,464 - __main__ - INFO - Database initialized successfully
+2025-09-30 14:41:24,473 - __main__ - INFO - ✅ Periodic task scheduler started
+2025-09-30 14:41:24,475 - __main__ - INFO - Metrics for 2025-09-30 already exist. Skipping.
+2025-09-30 14:41:24,491 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.246:5000
+2025-09-30 14:41:24,491 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-30 14:42:02,773 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:42:02] "[33mOPTIONS /register HTTP/1.1[0m" 404 -
+2025-09-30 14:43:22,767 - werkzeug - INFO - 127.0.0.1 - - [30/Sep/2025 14:43:22] "[33mOPTIONS /register HTTP/1.1[0m" 404 -
+2025-09-30 14:43:38,957 - __main__ - INFO - 🚀 Initializing Sehat Sahara Health Assistant...
+2025-09-30 14:43:38,958 - __main__ - INFO - 🦙 Checking Sehat Sahara API availability...
+2025-09-30 14:43:38,958 - __main__ - INFO - ⚠️ Sehat Sahara API not available - using rule-based responses with fallback
+2025-09-30 14:43:38,958 - __main__ - INFO - 🧠 Initializing Progressive NLU Processor...
+2025-09-30 14:43:38,958 - __main__ - INFO - ✅ NLU Processor initialized successfully
+2025-09-30 14:43:38,958 - __main__ - INFO - 💬 Initializing Progressive Response Generator...
+2025-09-30 14:43:38,959 - __main__ - INFO - ✅ Response Generator initialized successfully
+2025-09-30 14:43:38,959 - __main__ - INFO - Initializing Progressive Conversation Memory...
+2025-09-30 14:43:38,961 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 14:43:38,961 - conversation_memory - INFO - ✅ Sehat Sahara Conversation Memory initialized
+2025-09-30 14:43:38,961 - __main__ - INFO - Conversation Memory initialized successfully
+2025-09-30 14:43:38,961 - __main__ - INFO - ✅ All AI components initialized for Sehat Sahara.
+2025-09-30 14:43:38,993 - __main__ - INFO - Database initialized successfully
+2025-09-30 14:43:39,002 - __main__ - INFO - ✅ Periodic task scheduler started
+2025-09-30 14:43:39,004 - __main__ - INFO - Metrics for 2025-09-30 already exist. Skipping.
+2025-09-30 14:43:39,018 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.246:5000
+2025-09-30 14:43:39,018 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
